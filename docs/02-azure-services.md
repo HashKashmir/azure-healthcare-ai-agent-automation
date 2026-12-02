@@ -276,7 +276,7 @@ Azure Communication Services (ACS) is Microsoft's cloud communications platform.
 
 ### How Email Works in This Project
 
-All four automations send emails through ACS. The email sender address (`DoNotReply@...azurecomm.net`) is a verified sender registered in the ACS resource. All recipient overrides (manager email, employee email, billing staff email) route to the same Gmail address in this project (`hashimchughtai@gmail.com`) because that's what's configured in `.env`.
+All four automations send emails through ACS. The email sender address (`DoNotReply@...azurecomm.net`) is a verified sender registered in the ACS resource.
 
 In a production deployment, each email address in `.env` would be different:
 - `MANAGER_NOTIFICATION_EMAIL` → actual manager's email
