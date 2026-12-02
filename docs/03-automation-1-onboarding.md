@@ -291,7 +291,7 @@ if override:
     employee_email = override
 ```
 
-In a real deployment, this would use the employee's actual email from the HR record. In this project, the `.env` file sets `EMPLOYEE_NOTIFICATION_EMAIL=hashimchughtai@gmail.com`, so all test emails go to the same inbox regardless of which employee is being onboarded.
+In a real deployment, this would use the employee's actual email from the HR record. In this project, the `.env` file sets `EMPLOYEE_NOTIFICATION_EMAIL=[insertyouremailhere]@gmail.com`, so all test emails go to the same inbox regardless of which employee is being onboarded.
 
 ### HTML Email Construction
 
