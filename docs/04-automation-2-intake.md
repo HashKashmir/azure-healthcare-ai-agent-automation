@@ -315,7 +315,7 @@ Even when the patient is ineligible, they receive this email so they know their 
 
 ### Email Override
 
-Like all notification tools, the `PATIENT_NOTIFICATION_EMAIL` environment variable overrides the recipient. In this project, all test emails go to `hashimchughtai@gmail.com`.
+Like all notification tools, the `PATIENT_NOTIFICATION_EMAIL` environment variable overrides the recipient.
 
 ---
 
